@@ -22,23 +22,6 @@ struct ContentView: View {
     @State private var whereToGo: Route?
 
     var body: some View {
-        // Fullscreen
-//        WelcomePage()
-        // Tabs
-//        TabView {
-//            FirstPage()
-//            SecondPage()
-//            ThirdPage()
-//        }
-//        .tabViewStyle(.page)
-//        .ignoresSafeArea()
-//        .font(.title.bold())
-        // Navigation Stack
-//        NavigationStack {
-//            StartPage()
-//                .toolbarVisibility(.hidden, for: .navigationBar)
-//        }
-
         VStack {
             Text("Pra onde ir?")
                 .font(.largeTitle)
